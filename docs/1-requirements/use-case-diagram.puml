@@ -1,0 +1,24 @@
+@startuml use-case-diagram
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Respondent" as Resp
+actor "Form Creator" as Creator
+
+rectangle "SurveyForm" {
+  usecase "UC1 Fill Out Survey Draft" as UC1
+  usecase "UC2 Submit Survey Response" as UC2
+  usecase "UC3 Withdraw Response" as UC3
+  usecase "UC4 Create and Publish Survey" as UC4
+  usecase "UC5 Review Responses" as UC5
+}
+
+actor "Email\nService" as Email <<system>>
+
+Resp -- UC1
+Resp -- UC2
+Resp -- UC3
+Creator -- UC4
+Creator -- UC5
+UC2 -- Email
+@enduml

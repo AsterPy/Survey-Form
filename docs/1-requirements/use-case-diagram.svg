@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="365" viewBox="0 0 520 365" style="background:#FFFFFF;">
+  <style>
+    .box { fill: none; stroke: #181818; stroke-width: 1.2; }
+    .uc { fill: #F1F1F1; stroke: #181818; stroke-width: 0.8; }
+    .actor-head { fill: #F1F1F1; stroke: #181818; stroke-width: 0.8; }
+    .actor-body { fill: none; stroke: #181818; stroke-width: 0.8; }
+    .link { fill: none; stroke: #181818; stroke-width: 1; }
+    .title { font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #000000; text-anchor: middle; }
+    .label { font-family: Helvetica, Arial, sans-serif; font-size: 13px; fill: #000000; text-anchor: middle; }
+    .stereo { font-family: Helvetica, Arial, sans-serif; font-size: 12px; font-style: italic; fill: #000000; text-anchor: middle; }
+  </style>
+
+  <!-- System boundary: SurveyForm -->
+  <rect class="box" x="125" y="12" width="265" height="340" rx="3" ry="3"/>
+  <text class="title" x="257" y="32">SurveyForm</text>
+
+  <!-- Use cases -->
+  <ellipse class="uc" cx="257" cy="68" rx="108" ry="18"/>
+  <text class="label" x="257" y="73">UC1 Fill Out Survey Draft</text>
+
+  <ellipse class="uc" cx="257" cy="128" rx="112" ry="18"/>
+  <text class="label" x="257" y="133">UC2 Submit Survey Response</text>
+
+  <ellipse class="uc" cx="257" cy="188" rx="102" ry="18"/>
+  <text class="label" x="257" y="193">UC3 Withdraw Response</text>
+
+  <ellipse class="uc" cx="257" cy="248" rx="116" ry="18"/>
+  <text class="label" x="257" y="253">UC4 Create and Publish Survey</text>
+
+  <ellipse class="uc" cx="257" cy="308" rx="98" ry="18"/>
+  <text class="label" x="257" y="313">UC5 Review Responses</text>
+
+  <!-- Actor: Respondent -->
+  <g>
+    <circle class="actor-head" cx="52" cy="98" r="8"/>
+    <path class="actor-body" d="M52,106 L52,133 M39,114 L65,114 M52,133 L39,148 M52,133 L65,148"/>
+    <text class="label" x="52" y="164">Respondent</text>
+  </g>
+
+  <!-- Actor: Form Creator -->
+  <g>
+    <circle class="actor-head" cx="52" cy="248" r="8"/>
+    <path class="actor-body" d="M52,256 L52,283 M39,264 L65,264 M52,283 L39,298 M52,283 L65,298"/>
+    <text class="label" x="52" y="314">Form Creator</text>
+  </g>
+
+  <!-- Actor: Email Service -->
+  <g>
+    <text class="stereo" x="462" y="88">&#171;system&#187;</text>
+    <circle class="actor-head" cx="462" cy="100" r="8"/>
+    <path class="actor-body" d="M462,108 L462,135 M449,116 L475,116 M462,135 L449,150 M462,135 L475,150"/>
+    <text class="label" x="462" y="166">Email</text>
+    <text class="label" x="462" y="181">Service</text>
+  </g>
+
+  <!-- Associations -->
+  <line class="link" x1="72" y1="118" x2="152" y2="73"/>
+  <line class="link" x1="72" y1="128" x2="145" y2="128"/>
+  <line class="link" x1="72" y1="138" x2="158" y2="183"/>
+  <line class="link" x1="72" y1="272" x2="142" y2="251"/>
+  <line class="link" x1="72" y1="282" x2="160" y2="305"/>
+  <line class="link" x1="369" y1="128" x2="438" y2="128"/>
+</svg>
