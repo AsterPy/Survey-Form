@@ -9,8 +9,17 @@ Never give an AI tool passwords, keys or other people's personal data.
 | | |
 |---|---|
 | **Tool** | Gemini |
-| **What I asked** | Asked about the basic principles of use case modeling and asked for quick feedback on my Lab 1 draft. |
-| **What I accepted** | Clarified the extension numbering (`2a`, `2b`, `3a`, `5a`) and added the `Email Service` failure extension; |
-| **What I rejected, and why** | Rejected adding extra AI features to the system scope to keep `SurveyForm` simple and focused. |
+| **What I asked** | Asked about the basic rules for use case diagrams and specifications, and got brief feedback on my draft. |
+| **What I accepted** | Cleaned up extension numbering (`2a`, `2b`, `3a`, `5a`) and added an extension for `Email Service` failure. |
+| **What I rejected, and why** | Kept the system as a simple survey form without AI features to avoid unnecessary complexity. |
 
-<!-- Copy the block above for Lab 2, Lab 3, Lab 4 and Lab 5. -->
+## Lab 2 — 2026-12-24
+
+| | |
+|---|---|
+| **Tool** | Gemini |
+| **What I asked** | Asked about the basic rules for mapping a class diagram to an ERD and checked my draft. |
+| **What I accepted** | Kept `Question` and `Answer` as separate entities and noted why `BR-2` is checked in the API, not just the ERD. |
+| **What I rejected, and why** | Skipped adding a separate `User` table since it is not needed for `UC2`. |
+
+<!-- Copy the block above for Lab 3, Lab 4 and Lab 5. -->
