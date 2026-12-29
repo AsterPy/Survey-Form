@@ -31,5 +31,7 @@ The rules of your subject area that the system must keep, whoever uses it.
 | BR-1 | A response can be created, edited, or submitted only while its survey is Open (published and not closed). |
 | BR-2 | A response can transition to Submitted only when every required question in the survey has a non-empty answer. |
 | BR-3 | A respondent can have at most one active response (Draft or Submitted) per survey. |
+| BR-4 | A Submitted response can be Withdrawn by the Respondent only while its survey is still Open. |
+| BR-5 | Reviewed and Withdrawn are final states — no further edits or state transitions are allowed. |
 
 <!-- Everything marked TODO is yours to replace. When a lab is finished, no TODO is left on its page. -->

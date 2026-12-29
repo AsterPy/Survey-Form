@@ -22,4 +22,13 @@ Never give an AI tool passwords, keys or other people's personal data.
 | **What I accepted** | Kept `Question` and `Answer` as separate entities and noted why `BR-2` is checked in the API, not just the ERD. |
 | **What I rejected, and why** | Skipped adding a separate `User` table since it is not needed for `UC2`. |
 
-<!-- Copy the block above for Lab 3, Lab 4 and Lab 5. -->
+## Lab 3 — 2026-12-29
+
+| | |
+|---|---|
+| **Tool** | Gemini |
+| **What I asked** | Asked how sequence diagrams and state-event tables work and checked my draft. |
+| **What I accepted** | Added the email failure branch and the `[survey is Open]` guard on `Submitted × withdraw`. |
+| **What I rejected, and why** | Kept `Reviewed` and `Withdrawn` final without a reopen transition to keep it simple. |
+
+<!-- Copy the block above for Lab 4 and Lab 5. -->
