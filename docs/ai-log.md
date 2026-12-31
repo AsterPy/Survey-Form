@@ -40,4 +40,11 @@ Never give an AI tool passwords, keys or other people's personal data.
 | **What I accepted** | Tied `ADR-001` to saving `Submitted` before calling `Email Service`. |
 | **What I rejected, and why** | Skipped adding a message queue container to keep the architecture simple. |
 
-<!-- Copy the block above for Lab 5. -->
+## Lab 5 — 2026-12-31
+
+| | |
+|---|---|
+| **Tool** | Gemini |
+| **What I asked** | Asked how to organize the Python + SQLite code for `UC2` and the comparison table, and checked my code. |
+| **What I accepted** | Put all state transitions in one `transition()` function and added a test for email failure. |
+| **What I rejected, and why** | Used only Python's standard library instead of extra frameworks to keep setup simple. |
