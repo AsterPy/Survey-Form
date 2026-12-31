@@ -1,30 +1,30 @@
-workspace "Name of Your System" "One sentence: what the system is for." {
+workspace "SurveyForm" "Web platform for creating online surveys, collecting validated responses, and reviewing results." {
 
     model {
-        roleOne = person "Role One" "What this person wants from the system"
-        roleTwo = person "Role Two" "What this person wants from the system"
+        respondent = person "Respondent" "Fills out open surveys, saves drafts, submits or withdraws responses"
+        formCreator = person "Form Creator" "Creates and publishes surveys and reviews submitted responses"
 
-        yourSystem = softwareSystem "Name of Your System" "What the system does, in one sentence" {
-            webApp = container "Web App" "What the users see and do here" "HTML, JavaScript" "Browser"
-            api = container "API" "The business rules of the system" "Python"
-            database = container "Database" "What the system remembers" "SQLite" "Database"
+        surveyForm = softwareSystem "SurveyForm" "Manages surveys, validates responses against business rules, and tracks response lifecycles" {
+            webApp = container "Web App" "Provides browser UI for creating surveys, filling drafts, submitting, and reviewing responses" "HTML, JavaScript" "Browser"
+            api = container "API" "Enforces business rules (BR-1..BR-5), runs the Response state machine, and calls Email Service" "Python"
+            database = container "Database" "Stores surveys, questions, responses, and answers" "SQLite" "Database"
         }
 
-        externalSystem = softwareSystem "External System" "What it does for your system" "External"
+        emailService = softwareSystem "Email Service" "Delivers submission confirmation emails to respondents" "External"
 
-        roleOne -> webApp "Does something with"
-        roleTwo -> webApp "Does something else with"
+        respondent -> webApp "Fills out, submits, and withdraws responses using"
+        formCreator -> webApp "Creates surveys and reviews responses using"
         webApp -> api "Calls" "JSON/HTTP"
         api -> database "Reads and writes" "SQL"
-        api -> externalSystem "Sends something through" "HTTPS"
+        api -> emailService "Sends confirmation emails via" "HTTPS"
     }
 
     views {
-        systemContext yourSystem "context" {
+        systemContext surveyForm "context" {
             include *
             autolayout tb
         }
-        container yourSystem "containers" {
+        container surveyForm "containers" {
             include *
             autolayout tb
         }

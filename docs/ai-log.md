@@ -31,4 +31,13 @@ Never give an AI tool passwords, keys or other people's personal data.
 | **What I accepted** | Added the email failure branch and the `[survey is Open]` guard on `Submitted × withdraw`. |
 | **What I rejected, and why** | Kept `Reviewed` and `Withdrawn` final without a reopen transition to keep it simple. |
 
-<!-- Copy the block above for Lab 4 and Lab 5. -->
+## Lab 4 — 2026-12-31
+
+| | |
+|---|---|
+| **Tool** | Gemini |
+| **What I asked** | Asked about C4 views and ADR format and checked my draft. |
+| **What I accepted** | Tied `ADR-001` to saving `Submitted` before calling `Email Service`. |
+| **What I rejected, and why** | Skipped adding a message queue container to keep the architecture simple. |
+
+<!-- Copy the block above for Lab 5. -->
